@@ -1,32 +1,61 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Warm cream page, burgundy ink, pink accent, soft pastel cards */
 :root {
-  --background: #fef2f8;
-  --foreground: #1a0812;
+  --background: #faf6f3;
+  --foreground: #1d0f14;
   --card: #ffffff;
-  --card-foreground: #1a0812;
-  --muted: #fce7f3;
-  --muted-foreground: #8b5a78;
-  --border: #f5c0da;
+  --card-foreground: #1d0f14;
+  --muted: #f2e9e5;
+  --muted-foreground: #7a5c66;
+  --border: #e9dbd5;
   --accent: #e11d7a;
+  --accent-text: #c4125f;
   --accent-foreground: #ffffff;
+  --headline: #1d0f14;
+  --panel: #1d0f14;
+  --panel-foreground: #fdf4f1;
   --destructive: #dc2626;
   --ring: #e11d7a;
+
+  --lilac: #d6a5ea;
+  --mint: #a8ddd5;
+  --peach: #ecbc9d;
+  --sky: #bcdaf6;
+  --butter: #f1e49c;
+  --rose: #f3b9d0;
+
+  --wash-a: #f9c3dc;
+  --wash-b: #e5cdf7;
 }
 
 .dark {
-  --background: #0d0509;
-  --foreground: #fdf2f8;
-  --card: #140a10;
-  --card-foreground: #fdf2f8;
-  --muted: #1e1018;
-  --muted-foreground: #b8789a;
-  --border: #3a1828;
+  --background: #100a0b;
+  --foreground: #f9f1ee;
+  --card: #181112;
+  --card-foreground: #f9f1ee;
+  --muted: #221819;
+  --muted-foreground: #b9a0a6;
+  --border: #33252a;
   --accent: #e11d7a;
+  --accent-text: #ff7ab8;
   --accent-foreground: #ffffff;
+  --headline: #f9f1ee;
+  --panel: #2a1219;
+  --panel-foreground: #fdf4f1;
   --destructive: #ef4444;
   --ring: #e11d7a;
+
+  --lilac: #34263f;
+  --mint: #17332f;
+  --peach: #3f2c1f;
+  --sky: #1b2e42;
+  --butter: #38361a;
+  --rose: #40222d;
+
+  --wash-a: #4d1a35;
+  --wash-b: #33224d;
 }
 
 @theme inline {
@@ -38,9 +67,21 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
   --color-accent: var(--accent);
+  --color-accent-text: var(--accent-text);
   --color-accent-foreground: var(--accent-foreground);
+  --color-headline: var(--headline);
+  --color-panel: var(--panel);
+  --color-panel-foreground: var(--panel-foreground);
   --color-destructive: var(--destructive);
   --color-ring: var(--ring);
+  --color-lilac: var(--lilac);
+  --color-mint: var(--mint);
+  --color-peach: var(--peach);
+  --color-sky: var(--sky);
+  --color-butter: var(--butter);
+  --color-rose: var(--rose);
+  --color-wash-a: var(--wash-a);
+  --color-wash-b: var(--wash-b);
   --font-sans: var(--font-plex-sans);
   --font-mono: var(--font-jetbrains-mono);
   --font-display: var(--font-fraunces);
@@ -112,6 +153,26 @@ body::before {
 
 .animate-spin-slow {
   animation: spin-slow 14s linear infinite;
+}
+
+/* Friendlier, rounder display letterforms */
+.font-soft {
+  font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 40;
+}
+
+/* Fades the colour wash out towards the bottom of the hero */
+.hero-fade {
+  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
+  mask-image: linear-gradient(to bottom, #000 55%, transparent);
+}
+
+/* Pastel highlighter behind key phrases */
+.marker {
+  background: linear-gradient(transparent 58%, var(--marker, var(--butter)) 58%);
+  border-radius: 0.15em;
+  padding: 0 0.05em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -18,18 +18,18 @@ const plexSans = IBM_Plex_Sans({
 const fraunces = Fraunces({
   variable: "--font-fraunces",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
   style: ["normal", "italic"],
+  axes: ["SOFT", "WONK", "opsz"],
 });
 
 export const metadata: Metadata = {
-  title: "Marvy Nwaokobia — Full-stack & Protocol Engineer",
+  title: "Marvy Nwaokobia — Founder & Developer",
   description:
-    "Full-stack & protocol engineer. I build secure systems end-to-end — smart contracts, cryptography, backends, and the apps on top of them.",
+    "Founder and developer. Founder of Valor. I build full-stack apps and on-chain protocols, from backends and smart contracts to the apps on top of them.",
   openGraph: {
-    title: "Marvy Nwaokobia — Full-stack & Protocol Engineer",
+    title: "Marvy Nwaokobia — Founder & Developer",
     description:
-      "Full-stack & protocol engineer. I build secure systems end-to-end — smart contracts, cryptography, backends, and the apps on top of them.",
+      "Founder and developer. Founder of Valor. I build full-stack apps and on-chain protocols, from backends and smart contracts to the apps on top of them.",
     type: "website",
   },
 };
