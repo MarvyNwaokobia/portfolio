@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Without this, a lockfile higher up the filesystem is picked as the root
+  turbopack: { root: __dirname },
 };
 
 export default nextConfig;
